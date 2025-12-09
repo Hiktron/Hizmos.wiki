@@ -11,3 +11,5 @@ As a true Flipper Zero killer, HIZMOS offers more capabilities, more hardware po
 [-Hardware](https://github.com/Hiktron/Hizmos/wiki/Hardware:-RF-&-Wireless-Technology)
 
 [-Wiring](https://github.com/Hiktron/Hizmos/wiki/Wiring-and-circuits-diagram)
+
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/976f2ce3-994e-4b69-ac81-b99622a3949d" />
