@@ -45,6 +45,8 @@ RF data protocols
 
 Packet‑level analyzers (legally, with your own devices)
 
+![WhatsApp Image 2025-11-20 at 8 58 13 PM](https://github.com/user-attachments/assets/0f40e400-cafe-4036-bd8a-a06046b63137)
+
 # 2. Dual CC1101 Modules (Sub‑1GHz RF Transceivers)
 
 HIZMOS integrates two CC1101 chips, the gold standard for sub‑GHz experimentation.
